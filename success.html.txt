@@ -50,7 +50,7 @@ small{
     <h1>Phairoj Community</h1>
     <p>เข้าถึงกลุ่ม Telegram พิเศษ</p>
 
-    <div class="price">฿69 / เดือน</div>
+    <div class="price">฿420 / เดือน</div>
 
     <!-- 🔴 ใส่ลิงก์ Stripe Payment Link ของคุณตรงนี้ -->
     <a class="btn" href="https://buy.stripe.com/XXXXXXXX" target="_blank">
@@ -63,3 +63,4 @@ small{
 
 </body>
 </html>
+
